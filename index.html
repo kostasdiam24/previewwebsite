@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>LOCAL — Coffee & More | Πάτρα</title>
+    <meta
+      name="description"
+      content="LOCAL - Coffee & More. Καφετέρια στην καρδιά της Πάτρας, ανοιχτά όλο το 24ωρο. Αγίου Ανδρέου & Κανάρη 5-7, Πάτρα."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%237f9f88%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22serif%22>L</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+    <!-- ===================== HEADER / NAV ===================== -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#top" class="logo" aria-label="LOCAL Coffee & More — Αρχική">
+          <span class="logo-mark">L</span>
+          <span class="logo-text">LOCAL<em>coffee &amp; more</em></span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Κύρια πλοήγηση">
+          <ul>
+            <li><a href="#hero" class="nav-link">Αρχική</a></li>
+            <li><a href="#menu" class="nav-link">Μενού</a></li>
+            <li><a href="#about" class="nav-link">Ιστορία</a></li>
+            <li><a href="#testimonials" class="nav-link">Κριτικές</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#contact" class="nav-link">Επικοινωνία</a></li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost nav-cta">Οδηγίες</a>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Άνοιγμα μενού"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===================== HERO ===================== -->
+      <section class="hero" id="hero" aria-label="Καλωσόρισμα">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="grain"></div>
+          <div class="hero-ring hero-ring--1"></div>
+          <div class="hero-ring hero-ring--2"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">
+              Πάτρα &middot; Αγίου Ανδρέου &amp; Κανάρη 5-7
+            </p>
+            <h1 class="hero-title reveal">
+              Καφές που <em>μένει</em><br />
+              ανοιχτός μαζί σου.
+            </h1>
+            <p class="hero-sub reveal">
+              Το LOCAL είναι η γωνιά της πόλης που δεν κλείνει ποτέ. Espresso με
+              χαρακτήρα, freddo με ισορροπία, και μια ατμόσφαιρα φτιαγμένη για
+              να μένεις όση ώρα θες — 6 το πρωί ή 3 τα ξημερώματα.
+            </p>
+            <div class="hero-actions reveal">
+              <a href="#menu" class="btn btn-primary">Δες το μενού</a>
+              <a href="tel:+302610336576" class="btn btn-outline"
+                >Κάλεσε: 261 033 6576</a
+              >
+            </div>
+
+            <div class="hero-stats reveal">
+              <div class="stat">
+                <span class="stat-num">5.0</span>
+                <span class="stat-label">★ &middot; 34 κριτικές</span>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat">
+                <span class="stat-num" id="clockNum">--:--</span>
+                <span class="stat-label" id="clockLabel">ώρα Πάτρας</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" aria-hidden="true">
+            <div class="cup-card">
+              <svg
+                viewBox="0 0 200 220"
+                class="cup-illustration"
+                role="img"
+                aria-label="Εικονογράφηση φλιτζάνι καφέ"
+              >
+                <ellipse
+                  cx="100"
+                  cy="205"
+                  rx="70"
+                  ry="8"
+                  fill="var(--color-black-soft)"
+                  opacity="0.08"
+                />
+                <path
+                  d="M40 70 h120 l-10 100 a20 20 0 0 1 -20 18 h-60 a20 20 0 0 1 -20 -18 z"
+                  fill="var(--color-white)"
+                  stroke="var(--color-black)"
+                  stroke-width="3"
+                />
+                <path
+                  d="M160 90 q34 -4 34 26 q0 30 -34 30"
+                  fill="none"
+                  stroke="var(--color-black)"
+                  stroke-width="3"
+                />
+                <path
+                  class="steam steam-1"
+                  d="M75 55 q-10 -15 0 -30 q10 -15 0 -30"
+                  fill="none"
+                  stroke="var(--color-sage)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <path
+                  class="steam steam-2"
+                  d="M105 55 q-10 -15 0 -30 q10 -15 0 -30"
+                  fill="none"
+                  stroke="var(--color-sage)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <path
+                  class="steam steam-3"
+                  d="M135 55 q-10 -15 0 -30 q10 -15 0 -30"
+                  fill="none"
+                  stroke="var(--color-sage)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M42 82 h116"
+                  stroke="var(--color-sage)"
+                  stroke-width="6"
+                />
+              </svg>
+              <div class="open-badge">
+                <span class="dot" id="statusDot"></span>
+                <span id="statusText">Ανοιχτά τώρα</span>
+                <span class="open-badge-sub">όλο το 24ωρο</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#menu" class="scroll-cue" aria-hidden="true"
+          ><span></span> scroll</a
+        >
+      </section>
+
+      <!-- ===================== MENU ===================== -->
+      <section class="menu-section" id="menu" aria-label="Μενού">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow reveal">Το μενού</p>
+            <h2 class="section-title reveal">Καφές, φτιαγμένος με προσοχή</h2>
+            <p class="section-sub reveal">
+              Οι κλασικές συνταγές, όπως πρέπει να είναι — καμία συντόμευση.
+            </p>
+          </div>
+
+          <div
+            class="menu-tabs reveal"
+            role="tablist"
+            aria-label="Κατηγορίες μενού"
+          >
+            <button
+              class="menu-tab is-active"
+              role="tab"
+              aria-selected="true"
+              data-tab="hot"
+            >
+              Ζεστοί
+            </button>
+            <button
+              class="menu-tab"
+              role="tab"
+              aria-selected="false"
+              data-tab="cold"
+            >
+              Κρύοι
+            </button>
+            <button
+              class="menu-tab"
+              role="tab"
+              aria-selected="false"
+              data-tab="more"
+            >
+              &amp; More
+            </button>
+          </div>
+
+          <div class="menu-panels">
+            <ul class="menu-grid" data-panel="hot">
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Cappuccino</h3>
+                  <span class="price">2,20 €</span>
+                </div>
+                <p>
+                  Ο πιο δημοφιλής καφές, με απόλυτη ισορροπία καφέ και γάλακτος.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Cappuccino Latte</h3>
+                  <span class="price">2,40 €</span>
+                </div>
+                <p>
+                  Πλούσιο εσωτερικό γάλα και αφρόγαλα από πάνω — η αγαπημένη
+                  επιλογή.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Espresso <span class="tag">διπλό</span></h3>
+                  <span class="price">2,20 €</span>
+                </div>
+                <p>Έντονος, καθαρός χαρακτήρας. Για όσους ξέρουν τι θέλουν.</p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Espresso Americano</h3>
+                  <span class="price">2,20 €</span>
+                </div>
+                <p>
+                  Οι γεύσεις του espresso, απαλυμένες με ζεστό νερό. Διαρκεί και
+                  διαρκεί.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Espresso Macchiato</h3>
+                  <span class="price">2,40 €</span>
+                </div>
+                <p>
+                  «Σημαδεμένος» με λίγο γάλα — μικρός σε μέγεθος, μεγάλος σε
+                  γεύση.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Νες</h3>
+                  <span class="price">2,20 €</span>
+                </div>
+                <p>
+                  Στιγμιαίος καφές που ζεσταίνει αμέσως, με γεύση που μένει.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Φίλτρου</h3>
+                  <span class="price">2,20 €</span>
+                </div>
+                <p>Καφές φίλτρου για απόλαυση, όποια ώρα κι αν είναι.</p>
+              </li>
+            </ul>
+
+            <ul class="menu-grid" data-panel="cold" hidden>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Freddo Espresso</h3>
+                  <span class="price">2,20 €</span>
+                </div>
+                <p>
+                  Δροσερός, αναζωογονητικός — ο πιστός σύντροφος των ζεστών
+                  ημερών.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Freddo Cappuccino</h3>
+                  <span class="price">2,40 €</span>
+                </div>
+                <p>
+                  Παγωμένος espresso με κρύο αφρόγαλα — δροσίζει και ξυπνάει.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Freddo Cappuccino Latte</h3>
+                  <span class="price">2,40 €</span>
+                </div>
+                <p>
+                  Never too late for a latte. Γεμάτος γεύση, κάθε εποχή του
+                  χρόνου.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Frappé</h3>
+                  <span class="price">2,20 €</span>
+                </div>
+                <p>
+                  Ελληνικής καταγωγής, παγκόσμιας αναγνώρισης. Καλοκαίρι σε
+                  ποτήρι.
+                </p>
+              </li>
+            </ul>
+
+            <ul class="menu-grid" data-panel="more" hidden>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Μπαγκέτες</h3>
+                  <span class="price">από 3,50 €</span>
+                </div>
+                <p>
+                  Φρέσκες, γεμιστές καθημερινά — placeholder τιμή, ρωτήστε το
+                  προσωπικό.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Γιαούρτι με μέλι &amp; φρούτα</h3>
+                  <span class="price">από 3,90 €</span>
+                </div>
+                <p>
+                  Το must-try dessert των stammtisch — απαλό, φρέσκο,
+                  ισορροπημένο.
+                </p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Επιλογή τσαγιών</h3>
+                  <span class="price">από 2,20 €</span>
+                </div>
+                <p>Μια από τις πιο δημοφιλείς λίστες τσαγιού της περιοχής.</p>
+              </li>
+              <li class="menu-item reveal">
+                <div class="menu-item-top">
+                  <h3>Σπιτικά γλυκά</h3>
+                  <span class="price">από 3,00 €</span>
+                </div>
+                <p>Placeholder — η λίστα ανανεώνεται εποχιακά.</p>
+              </li>
+            </ul>
+          </div>
+
+          <p class="menu-note reveal">
+            * Ενδεικτικές τιμές &amp; προϊόντα. Δες το πλήρες μενού &amp;
+            παράγγειλε online.
+          </p>
+          <div class="reveal" style="text-align: center">
+            <a href="#" class="btn btn-primary" id="orderOnlineBtn"
+              >Παραγγελία online</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== ABOUT ===================== -->
+      <section class="about-section" id="about" aria-label="Η ιστορία μας">
+        <div class="container about-inner">
+          <div class="about-copy reveal">
+            <p class="eyebrow">Η ιστορία</p>
+            <h2 class="section-title">Μια γωνιά στην καρδιά της Πάτρας</h2>
+            <p>
+              Το LOCAL γεννήθηκε από μια απλή ιδέα: ένας καφές, όποια ώρα κι αν
+              χτυπήσει η ανάγκη. Στη διασταύρωση Αγίου Ανδρέου &amp; Κανάρη,
+              λίγα βήματα από το κέντρο, το μαγαζί άνοιξε τις πόρτες του για να
+              είναι εκεί — πρωί, μεσημέρι, βράδυ, ξημερώματα.
+            </p>
+            <p>
+              <em>[Placeholder]</em> Ξεκινήσαμε σαν ένα μικρό, οικογενειακό
+              εγχείρημα με αγάπη για την ποιότητα, και χτίσαμε σιγά-σιγά μια
+              σχέση εμπιστοσύνης με τη γειτονιά — ένα φλιτζάνι τη φορά.
+            </p>
+
+            <ul class="about-facts">
+              <li><strong>24/7</strong><span>Ανοιχτά όλο το 24ωρο</span></li>
+              <li>
+                <strong>5.0★</strong><span>Μέση βαθμολογία σε 34 κριτικές</span>
+              </li>
+              <li>
+                <strong>100%</strong><span>Φιλόξενο, ήσυχο περιβάλλον</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-visual reveal" aria-hidden="true">
+            <div class="chart-card">
+              <p class="chart-title">Ο ρυθμός μιας Κυριακής</p>
+              <div class="bar-chart" id="barChart">
+                <div class="bar" style="--h: 22%"></div>
+                <div class="bar" style="--h: 38%"></div>
+                <div class="bar" style="--h: 66%"></div>
+                <div class="bar" style="--h: 88%"></div>
+                <div class="bar" style="--h: 74%"></div>
+                <div class="bar" style="--h: 52%"></div>
+                <div class="bar" style="--h: 60%"></div>
+                <div class="bar" style="--h: 35%"></div>
+              </div>
+              <div class="chart-axis">
+                <span>6πμ</span><span>9πμ</span><span>12μμ</span><span>3μμ</span
+                ><span>6μμ</span><span>9μμ</span><span>12πμ</span
+                ><span>3πμ</span>
+              </div>
+              <p class="chart-caption">
+                Ενδεικτική κίνηση &middot; πάντα ανοιχτά για σένα
+              </p>
+            </div>
+
+            <div class="badge-row">
+              <span class="mini-badge">Καλό για παιδιά</span>
+              <span class="mini-badge">Ήσυχη ατμόσφαιρα</span>
+              <span class="mini-badge">Κάρτες &amp; NFC</span>
+              <span class="mini-badge">Delivery χωρίς επαφή</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TESTIMONIALS ===================== -->
+      <section
+        class="testimonials-section"
+        id="testimonials"
+        aria-label="Κριτικές πελατών"
+      >
+        <div class="container">
+          <div class="section-head section-head--center">
+            <p class="eyebrow reveal">Κριτικές</p>
+            <h2 class="section-title reveal">Τι λέει η γειτονιά</h2>
+            <div class="rating-row reveal">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>5.0 από 34 αξιολογήσεις Google</span>
+            </div>
+          </div>
+
+          <div class="testimonial-track-wrap reveal">
+            <div class="testimonial-track" id="testimonialTrack">
+              <blockquote class="testimonial-card">
+                <p>
+                  “Τέλειος καφές, πολύ νόστιμες μπαγκέτες και τα γιαούρτια δεν
+                  παίζονται! Το προσωπικό ευγενέστατο και το delivery πολύ
+                  γρήγορο!”
+                </p>
+                <footer>
+                  <strong>Katerina Galani</strong
+                  ><span>Google &middot; πριν από έναν μήνα</span>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <p>
+                  “Φοβερό μαγαζί στην καρδιά της Πάτρας, πεντακάθαρο, με
+                  ποιότητα στα προϊόντα και ολονύχτια εξυπηρέτηση!”
+                </p>
+                <footer>
+                  <strong>Παναγιώτης Κωνσταντόπουλος</strong
+                  ><span>Google &middot; πριν από 5 μήνες</span>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <p>
+                  “Τέλειος καφές και γενικότερα ποιότητα που λίγα μαγαζιά έχουν
+                  στην Πάτρα. Ευγενέστατο προσωπικό και επαγγελματίες οι
+                  ιδιοκτήτες.”
+                </p>
+                <footer>
+                  <strong>Χρήστος Οικονομόπουλος</strong
+                  ><span>Google &middot; πριν από 6 μήνες</span>
+                </footer>
+              </blockquote>
+            </div>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== GALLERY ===================== -->
+      <section class="gallery-section" id="gallery" aria-label="Gallery">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow reveal">Gallery</p>
+            <h2 class="section-title reveal">Μια ματιά μέσα στο LOCAL</h2>
+          </div>
+
+          <div class="gallery-grid">
+            <figure
+              class="gallery-item reveal gallery-item--wide"
+              data-caption="Ο πάγκος μας, γεμάτος με τα καθημερινά must"
+            >
+              <span class="ph ph--cup" aria-hidden="true"></span>
+            </figure>
+            <figure
+              class="gallery-item reveal"
+              data-caption="Cappuccino με χαρακτηριστικό αφρόγαλα"
+            >
+              <span class="ph ph--foam" aria-hidden="true"></span>
+            </figure>
+            <figure
+              class="gallery-item reveal"
+              data-caption="Η γωνιά μας στην Αγίου Ανδρέου"
+            >
+              <span class="ph ph--corner" aria-hidden="true"></span>
+            </figure>
+            <figure
+              class="gallery-item reveal"
+              data-caption="Freddo espresso, πάντα δροσερό"
+            >
+              <span class="ph ph--iced" aria-hidden="true"></span>
+            </figure>
+            <figure
+              class="gallery-item reveal gallery-item--tall"
+              data-caption="Στιγμές γύρω από το τραπέζι"
+            >
+              <span class="ph ph--table" aria-hidden="true"></span>
+            </figure>
+            <figure
+              class="gallery-item reveal"
+              data-caption="Γιαούρτι με μέλι, το αγαπημένο dessert"
+            >
+              <span class="ph ph--yogurt" aria-hidden="true"></span>
+            </figure>
+          </div>
+          <p class="menu-note reveal" style="text-align: center">
+            Placeholder εικόνες &middot; ανέβασε πραγματικές φωτογραφίες του
+            καταστήματος
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== CTA ===================== -->
+      <section class="cta-section" aria-label="Παραγγείλε τώρα">
+        <div class="container cta-inner">
+          <p class="eyebrow reveal">Ανοιχτά αυτή τη στιγμή</p>
+          <h2 class="cta-title reveal">
+            Ο καφές σου σε περιμένει —<br />όποια ώρα κι αν είναι.
+          </h2>
+          <div class="hero-actions reveal" style="justify-content: center">
+            <a href="#" class="btn btn-primary">Παράγγειλε online</a>
+            <a href="#contact" class="btn btn-outline btn-outline--dark"
+              >Βρες μας</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CONTACT ===================== -->
+      <section class="contact-section" id="contact" aria-label="Επικοινωνία">
+        <div class="container contact-inner">
+          <div class="contact-info reveal">
+            <p class="eyebrow">Επικοινωνία</p>
+            <h2 class="section-title">Έλα από εδώ</h2>
+
+            <ul class="info-list">
+              <li>
+                <span class="info-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Διεύθυνση</strong
+                  ><span>Αγίου Ανδρέου &amp; Κανάρη 5-7, Πάτρα 262 22</span>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon" aria-hidden="true">☎</span>
+                <div>
+                  <strong>Τηλέφωνο</strong
+                  ><a href="tel:+302610336576">261 033 6576</a>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon" aria-hidden="true">⏰</span>
+                <div>
+                  <strong>Ώρες λειτουργίας</strong
+                  ><span>Ανοιχτά όλο το 24ωρο, κάθε μέρα</span>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon" aria-hidden="true">🚲</span>
+                <div>
+                  <strong>Παραλαβή &amp; Delivery</strong
+                  ><span
+                    >Παραλαβή έξω, delivery χωρίς επαφή, φαγητό στον χώρο</span
+                  >
+                </div>
+              </li>
+            </ul>
+
+            <div class="map-embed">
+              <iframe
+                title="Χάρτης τοποθεσίας LOCAL Coffee & More"
+                src="https://maps.google.com/maps?q=Agiou%20Andreou%20%26%20Kanari%205-7%2C%20Patra&z=16&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <p class="eyebrow">Στείλε μήνυμα</p>
+            <h2
+              class="section-title"
+              style="font-size: clamp(1.5rem, 3vw, 2rem)"
+            >
+              Έχεις μια ερώτηση;
+            </h2>
+
+            <div class="form-row">
+              <label for="name">Όνομα</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Το όνομά σου"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="message">Μήνυμα</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Πες μας τι σκέφτεσαι..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="formSubmit">
+              Αποστολή μηνύματος
+            </button>
+            <p
+              class="form-status"
+              id="formStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#top" class="logo logo--footer">
+          <span class="logo-mark">L</span>
+          <span class="logo-text">LOCAL<em>coffee &amp; more</em></span>
+        </a>
+        <nav aria-label="Footer πλοήγηση">
+          <a href="#menu">Μενού</a>
+          <a href="#about">Ιστορία</a>
+          <a href="#testimonials">Κριτικές</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Επικοινωνία</a>
+        </nav>
+        <div class="footer-social" aria-label="Κοινωνικά δίκτυα">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <div class="container">
+        <p class="footer-fine">
+          © <span id="year"></span> LOCAL — Coffee &amp; More. Αγίου Ανδρέου
+          &amp; Κανάρη 5-7, Πάτρα. Όλα τα δικαιώματα διατηρούνται.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
